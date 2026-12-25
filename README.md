@@ -15,5 +15,4 @@
 
 - [My Learning](https://github.com/rsharifnasab/my-learning) — Notes, experiments, and things I've learned along the way.
 - [My Teaching](https://github.com/rsharifnasab/my-teaching) — Teaching slides, educational materials, and code examples.
-- [Dotfiles](https://github.com/rsharifnasab/dotfiles) — My personal development environment and configurations. "My Teaching" (https://github.com/rsharifnasab/my-teaching) — Teaching slides, educational materials, and code examples.
-- "Dotfiles" (https://github.com/rsharifnasab/dotfiles) — My personal development environment and configurations.
+- [Dotfiles](https://github.com/rsharifnasab/dotfiles) — My personal development environment and configurations.
